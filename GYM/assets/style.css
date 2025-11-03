@@ -1,0 +1,20 @@
+body {
+  background-color: #f5f5f5;
+  font-family: "Roboto", sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+input.form-control {
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.btn {
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 10px;
+}
